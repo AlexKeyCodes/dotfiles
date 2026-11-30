@@ -87,6 +87,7 @@ noto-fonts-emoji
 
 # Apps
 firefox
+discord
 imv
 mpv
 obs-studio

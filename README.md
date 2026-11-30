@@ -70,7 +70,7 @@ want: `./install.sh packages link`.
 | Wi-Fi, Bluetooth, audio | nmtui or impala, bluetui, pulsemixer |
 | Ruby and Node versions | mise |
 | Containers | Docker, with compose and buildx |
-| Apps | Firefox, mpv, OBS, Transmission |
+| Apps | Firefox, Discord, mpv, OBS, Transmission |
 
 Not included on purpose: databases. Run them in containers when a project needs them.
 

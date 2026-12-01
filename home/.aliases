@@ -17,3 +17,6 @@ alias bspec='bin/rspec'
 # ZSH
 alias zshconf='nvim ~/.zshrc'
 alias zshres='source ~/.zshrc'
+
+# Colour ls output (directories, symlinks, executables etc. get different colours)
+alias ls='ls --color=auto'

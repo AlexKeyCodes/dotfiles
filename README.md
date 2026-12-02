@@ -61,7 +61,7 @@ want: `./install.sh packages link`.
 | Terminal | ghostty |
 | Shell and prompt | zsh, starship |
 | Editor | Neovim (LazyVim) |
-| Git | lazygit |
+| Git | lazygit, GitHub CLI (gh) |
 | System info | fastfetch |
 | Files | yazi |
 | Images, PDFs | imv, zathura |

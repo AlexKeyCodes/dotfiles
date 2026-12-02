@@ -72,6 +72,7 @@ unzip
 # Development
 git
 lazygit
+github-cli
 openssh
 mise
 docker
